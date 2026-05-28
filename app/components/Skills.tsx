@@ -11,16 +11,39 @@ const skills = [
 
 export default function Skills() {
   return (
-    <section className="py-16 px-8 bg-white">
-      <h2 className="text-4xl font-bold text-center mb-10">
+    <section
+      style={{
+        padding: "40px",
+        textAlign: "center",
+      }}
+    >
+      <h1
+        style={{
+          fontSize: "40px",
+          marginBottom: "30px",
+        }}
+      >
         My Skills
-      </h2>
+      </h1>
 
-      <div className="flex flex-wrap justify-center gap-4">
+      <div
+        style={{
+          display: "flex",
+          flexWrap: "wrap",
+          justifyContent: "center",
+          gap: "20px",
+        }}
+      >
         {skills.map((skill) => (
           <div
             key={skill}
-            className="bg-black text-white px-6 py-3 rounded-full"
+            style={{
+              backgroundColor: "black",
+              color: "white",
+              padding: "15px 25px",
+              borderRadius: "30px",
+              fontSize: "18px",
+            }}
           >
             {skill}
           </div>

@@ -1,4 +1,4 @@
-
+import Skills from "../components/Skills";
 export default function AboutPage() {
 
   return (
@@ -27,6 +27,7 @@ export default function AboutPage() {
           <li>Tailwind CSS</li>
           <li>Backend Development</li>
         </ul>
+        <Skills/>
       </div>
     </section>
   );
