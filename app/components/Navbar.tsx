@@ -1,5 +1,6 @@
 import Link from "next/link";
 import DarkMode from "./Darkmode";
+import Skills from "./Skills";
 
 export default function Navbar() {
   return (
